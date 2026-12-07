@@ -1,0 +1,10 @@
+{
+  "input_file": "data\\inbox\\coaches_new.xlsx",
+  "extracted": 7,
+  "valid": 5,
+  "rejected": 2,
+  "inserted": 5,
+  "valid_output": "data\\processed\\coaches_new_valid.csv",
+  "rejected_output": "data\\rejected\\coaches_new_rejected.csv",
+  "visualization": "reports\\etl_result_coaches_new.png"
+}

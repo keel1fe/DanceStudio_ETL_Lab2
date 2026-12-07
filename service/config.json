@@ -1,0 +1,12 @@
+{
+  "watch_folder": "data/inbox",
+  "check_interval_seconds": 15,
+  "supported_extensions": [
+    ".xlsx"
+  ],
+  "state_database": "data/state/processed_files.sqlite3",
+  "processed_folder": "data/archive/processed",
+  "duplicates_folder": "data/archive/duplicates",
+  "failed_folder": "data/archive/failed",
+  "stable_scans": 2
+}
